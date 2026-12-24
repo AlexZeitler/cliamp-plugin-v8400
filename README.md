@@ -1,5 +1,7 @@
 # cliamp-plugin-v8400
 
+https://github.com/user-attachments/assets/8d0a6869-5ae7-4a24-97fc-1391308f4ce4
+
 A perspective level display for [cliamp](https://cliamp.stream), modeled on the
 liquid crystal display of the Grundig V 8400, a hi-fi amplifier from the late
 1980s. Two wings, a power meter and a tone display open up from one vanishing
