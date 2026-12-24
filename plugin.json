@@ -1,0 +1,9 @@
+{
+  "abi": 1,
+  "id": "v8400",
+  "name": "v8400",
+  "version": "1.0.0",
+  "description": "Perspective spectrum display inspired by a late 1980s hi-fi amplifier LCD.",
+  "visualizer": true,
+  "commands": ["ping"]
+}

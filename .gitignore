@@ -1,0 +1,4 @@
+/target
+/tmp
+# raw screen recordings, too large for GitHub
+/assets/reel-*.mp4
